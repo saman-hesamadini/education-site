@@ -1,117 +1,84 @@
-# Online Learning Platform
+# Educational Platform
 
-A full-stack online learning platform built with **Next.js, React, and MongoDB**. This project provides an environment for browsing educational courses, managing user accounts, and handling course-related operations through an administrative dashboard.
+A full-stack educational platform built with Next.js and MongoDB, designed to provide an online learning experience with course management and administrative features.
 
-## Features
+## 🚀 Overview
 
-### User Features
+This project is an educational website that allows users to explore learning content while providing administrators with tools to manage the platform.
 
-- User authentication with OTP verification.
-- Browse and explore available courses.
-- View course details and chapters.
-- Add courses to the shopping cart.
-- Checkout and payment flow.
-- Submit and view course comments.
-- Manage user profile and account settings.
-- View purchased courses and licenses.
+## ✨ Features
 
-### Admin Dashboard
+- User authentication and authorization
+- Course management
+- Admin dashboard
+- User management
+- Order management
+- Category management
+- Educational content management
+- Database integration with MongoDB
 
-- Manage courses and course categories.
-- Add and edit course information.
-- Manage users and orders.
-- Review, approve, delete, and reply to comments.
-- Manage discounts.
-- Access administrative dashboard and settings.
+## 🛠️ Tech Stack
 
-## Tech Stack
+**Frontend**
+- Next.js
+- React
+- JavaScript
+- Tailwind CSS
 
-| Technology   | Purpose                    |
-| ------------ | -------------------------- |
-| Next.js      | Full-stack React framework |
-| React        | User interface             |
-| JavaScript   | Application logic          |
-| Tailwind CSS | Styling                    |
-| MongoDB      | Database                   |
-| Mongoose     | MongoDB object modeling    |
-| Axios        | HTTP requests              |
-| JWT          | Authentication             |
-| CKEditor 5   | Rich text editing          |
+**Backend & Database**
+- Next.js server-side functionality
+- MongoDB
+- Mongoose
+- JWT Authentication
 
-## Project Structure
+**Tools & Libraries**
+- Axios
+- CKEditor 5
+- React Icons
+- React Hot Toast
 
-```text
-education-site/
-├── app/
-│   ├── (admin)/
-│   ├── (auth)/
-│   ├── (public)/
-│   ├── (user)/
-│   └── api/
-├── components/
-├── configs/
-├── context/
-├── models/
-├── public/
-├── utils/
-├── middleware.js
-├── package.json
-└── README.md
-```
+## ⚙️ Getting Started
 
-## Getting Started
+### Prerequisites
 
-### 1. Clone the Repository
+- Node.js
+- MongoDB
+- npm
+
+### Installation
+
+1. Clone the repository:
 
 ```bash
 git clone https://github.com/saman-hesamadini/education-site.git
 ```
 
-### 2. Navigate to the Project Directory
+2. Navigate to the project directory:
 
 ```bash
 cd education-site
 ```
 
-### 3. Install Dependencies
+3. Install dependencies:
 
 ```bash
 npm install
 ```
 
-### 4. Configure Environment Variables
+4. Configure your environment variables in a `.env.local` file.
 
-Create a `.env.local` file in the root directory and configure the required environment variables.
-
-```env
-MONGO_URI=your_mongodb_connection_string
-ACCESS_TOKEN_SECRET=your_access_token_secret
-```
-
-Make sure to configure any additional environment variables required by your payment and SMS services.
-
-### 5. Run the Development Server
+5. Start the development server:
 
 ```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open [http://localhost:3000](http://localhost:3000) to view the application.
 
-## Available Scripts
+## 👨‍💻 Developer
 
-| Command         | Description              |
-| --------------- | ------------------------ |
-| `npm run dev`   | Start development server |
-| `npm run build` | Build the application    |
-| `npm run start` | Start production server  |
+**Saman Hesamadini**
 
-## Author
+Frontend Developer
 
-**Saman**
-
-GitHub: [@saman-hesamadini](https://github.com/saman-hesamadini)
-
----
-
-This project was developed as a hands-on full-stack learning experience, focusing on building practical web application features with Next.js and MongoDB.
+[GitHub](https://github.com/saman-hesamadini) | [LinkedIn](https://www.linkedin.com/in/saman-hesamadini-5a397b352/)
